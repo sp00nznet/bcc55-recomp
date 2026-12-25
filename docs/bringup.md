@@ -5,12 +5,12 @@ names the address it was found at, so a later lift can be checked against it.
 
 ## Getting the files
 
-The archive.org item `BCC55PubliclyAvailableBorlandCCompiler5.5` is a zip of
+The copy used here is a zip of
 an installed `BCC55\` folder (SHA-1 `44a7705e...371d`, SHA-256
 `8944076e...f7cc`), not the original `freecommandLinetools.exe`. CMake's CI
 (`.gitlab/ci/borland.ps1`) pins a SHA-256 for BCC 5.5, but for its own
 repackaged zip (`bcc5.5-1.zip`, internal to Kitware), so it can't check this
-one. The Wayback copy of the installer was unreachable at the time. The
+one. The
 binaries identify themselves as 5.5.1 (`bcc32` banner, PE stamps
 `0x3989C322` and `0x395BC444`), the version Borland's patch made, and
 `run_lift.py` checks those stamps.
